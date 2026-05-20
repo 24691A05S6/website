@@ -1,0 +1,304 @@
+<!-- ================= LOCATIONS PAGE : locations.html ================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bangalore Locations</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    font-family:'Poppins',sans-serif;
+}
+
+header{
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#020617;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo-container img{
+    width:120px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:17px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.container{
+    padding:70px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h1{
+    font-size:45px;
+    color:#38bdf8;
+}
+
+.title p{
+    color:#cbd5e1;
+    margin-top:10px;
+}
+
+.locations-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.location-box{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.3s;
+    border:1px solid transparent;
+}
+
+.location-box:hover{
+    transform:translateY(-8px);
+    border-color:#38bdf8;
+}
+
+.location-box h2{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.location-box p{
+    color:#cbd5e1;
+    margin-bottom:20px;
+}
+
+.location-box a{
+    display:inline-block;
+    padding:10px 22px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.location-box a:hover{
+    background:#0ea5e9;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#020617;
+    margin-top:60px;
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:15px;
+    }
+
+    .title h1{
+        font-size:35px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo-container">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Dell_logo_2016.svg" alt="Dell Logo">
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="locations.html">Locations</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<!-- Main Section -->
+
+<div class="container">
+
+<div class="title">
+<h1>Bangalore Primary Locations</h1>
+<p>Select any location to explore more details.</p>
+</div>
+
+<div class="locations-grid">
+
+<div class="location-box">
+<h2>Electronic City</h2>
+<p>Technology Hub</p>
+<a href="https://maps.google.com/?q=Electronic+City+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Whitefield</h2>
+<p>IT & Business Area</p>
+<a href="https://maps.google.com/?q=Whitefield+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Koramangala</h2>
+<p>Startup Ecosystem</p>
+<a href="https://maps.google.com/?q=Koramangala+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Indiranagar</h2>
+<p>Commercial Zone</p>
+<a href="https://maps.google.com/?q=Indiranagar+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>MG Road</h2>
+<p>Shopping District</p>
+<a href="https://maps.google.com/?q=MG+Road+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Jayanagar</h2>
+<p>Residential Area</p>
+<a href="https://maps.google.com/?q=Jayanagar+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Rajajinagar</h2>
+<p>Business District</p>
+<a href="https://maps.google.com/?q=Rajajinagar+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Yelahanka</h2>
+<p>North Bangalore</p>
+<a href="https://maps.google.com/?q=Yelahanka+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Marathahalli</h2>
+<p>Tech Corridor</p>
+<a href="https://maps.google.com/?q=Marathahalli+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Hebbal</h2>
+<p>Airport Connectivity</p>
+<a href="https://maps.google.com/?q=Hebbal+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>BTM Layout</h2>
+<p>Commercial Hub</p>
+<a href="https://maps.google.com/?q=BTM+Layout+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>HSR Layout</h2>
+<p>Modern Township</p>
+<a href="https://maps.google.com/?q=HSR+Layout+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Banashankari</h2>
+<p>South Bangalore</p>
+<a href="https://maps.google.com/?q=Banashankari+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Malleshwaram</h2>
+<p>Historic Area</p>
+<a href="https://maps.google.com/?q=Malleshwaram+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Bellandur</h2>
+<p>Corporate Area</p>
+<a href="https://maps.google.com/?q=Bellandur+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>JP Nagar</h2>
+<p>Residential & IT Area</p>
+<a href="https://maps.google.com/?q=JP+Nagar+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Basavanagudi</h2>
+<p>Cultural Area</p>
+<a href="https://maps.google.com/?q=Basavanagudi+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Sarjapur Road</h2>
+<p>IT Expansion Zone</p>
+<a href="https://maps.google.com/?q=Sarjapur+Road+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>KR Puram</h2>
+<p>Transport Hub</p>
+<a href="https://maps.google.com/?q=KR+Puram+Bangalore">View Location</a>
+</div>
+
+<div class="location-box">
+<h2>Peenya</h2>
+<p>Industrial Area</p>
+<a href="https://maps.google.com/?q=Peenya+Bangalore">View Location</a>
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+© 2026 Dell Inspired Bangalore Locations Website
+</footer>
+
+</body>
+</html>

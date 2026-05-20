@@ -1,0 +1,217 @@
+<!-- ================= SERVICES PAGE : services.html ================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dell Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    font-family:'Poppins',sans-serif;
+}
+
+header{
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#020617;
+}
+
+.logo-container img{
+    width:120px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:17px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.container{
+    padding:70px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h1{
+    font-size:45px;
+    color:#38bdf8;
+}
+
+.title p{
+    color:#cbd5e1;
+    margin-top:10px;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.service-box{
+    background:#1e293b;
+    padding:35px;
+    border-radius:20px;
+    transition:0.3s;
+    border:1px solid transparent;
+}
+
+.service-box:hover{
+    transform:translateY(-8px);
+    border-color:#38bdf8;
+}
+
+.service-box img{
+    width:100%;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.service-box h2{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+.service-box p{
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    margin-top:50px;
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:15px;
+    }
+
+    .title h1{
+        font-size:35px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo-container">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Dell_logo_2016.svg" alt="Dell Logo">
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="locations.html">Locations</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<!-- Services Section -->
+
+<div class="container">
+
+<div class="title">
+<h1>Our Dell Services</h1>
+<p>Professional technology and business solutions for customers.</p>
+</div>
+
+<div class="services-grid">
+
+<!-- Laptop Service -->
+
+<div class="service-box">
+
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=1200&auto=format&fit=crop">
+
+<h2>Laptop Services</h2>
+
+<p>
+Complete Dell laptop repair, maintenance, software installation,
+hardware replacement, and performance optimization services.
+</p>
+
+</div>
+
+<!-- Business Service -->
+
+<div class="service-box">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop">
+
+<h2>Business Solutions</h2>
+
+<p>
+Smart business solutions including enterprise systems,
+office setup, cloud integration, and IT infrastructure support.
+</p>
+
+</div>
+
+<!-- Support Service -->
+
+<div class="service-box">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+
+<h2>Customer Support</h2>
+
+<p>
+24/7 technical assistance, troubleshooting, warranty support,
+and customer care services for Dell products.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+© 2026 Dell Inspired Services Website
+</footer>
+
+</body>
+</html>
